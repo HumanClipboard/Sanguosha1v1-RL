@@ -18,5 +18,3 @@
 ## 更多说明
 
 - 完整 RL 架构设计：[DESIGN.md](DESIGN.md)
-- 引擎编译与启动网页：[engine/README.md](engine/README.md)
-- 训练参数、预设与评测：[model-src/README.md](model-src/README.md)
