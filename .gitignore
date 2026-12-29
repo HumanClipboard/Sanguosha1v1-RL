@@ -1,0 +1,61 @@
+# Local references, recordings and scratch work
+/.local/
+/example-ApotheosisAI/
+/素材/
+/.record/
+.codex_tmp/
+*.log
+
+# Local credentials and host fingerprints
+服务器登录指令*.txt*
+*.dpapi
+*known_hosts*
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+!.env.example
+
+# Training and evaluation outputs
+runs/
+run_archives/
+model_cache/
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Python and native extensions
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Rust and frontend builds (keep dependency lockfiles)
+target/
+node_modules/
+build/
+dist/
+*.tsbuildinfo
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

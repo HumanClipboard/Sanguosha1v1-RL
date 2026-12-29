@@ -1,0 +1,277 @@
+/* Scoped obsidian research-console theme for non-table pages and header */
+:root {
+  --bg: #0c1518;
+  --panel: #152326;
+  --edge: #304143;
+  --muted: #a4b9b8;
+  --gold: #f0b85c;
+  --jade: #34d399;
+  --bar: 56px;
+}
+
+header.studioNav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 0 clamp(16px, 2.8vw, 40px);
+  height: var(--bar);
+  background: rgba(10, 15, 18, 0.86);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(148, 179, 174, 0.14);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  gap: clamp(16px, 3.2vw, 44px);
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+header.studioNav .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #edf3f1;
+}
+
+header.studioNav .brand span {
+  font-family: "STKaiti", "KaiTi", "SimSun", rlCN, serif;
+  width: 29px;
+  height: 29px;
+  line-height: 27px;
+  font-size: 18px;
+  transform: rotate(-5deg);
+  background: linear-gradient(145deg, #a83826, #7a2419);
+  border: 1px solid rgba(240, 184, 92, 0.65);
+  box-shadow: inset 0 0 0 2px rgba(122, 36, 25, 0.85), 0 2px 8px rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  color: #ffebc7;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+header.studioNav .brand strong {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.08;
+  font-weight: 600;
+}
+
+header.studioNav .brand small {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7d9692;
+  margin-top: 2px;
+}
+
+header.studioNav nav {
+  gap: 4px;
+  height: 100%;
+}
+
+header.studioNav nav a {
+  position: relative;
+  height: 100%;
+  padding: 0 14px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #93aba7;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  gap: 7px;
+  transition: color 0.16s, background 0.16s, border-color 0.16s;
+}
+
+header.studioNav nav a svg {
+  width: 15px;
+  height: 15px;
+  opacity: 0.82;
+}
+
+header.studioNav nav a:hover {
+  color: #e6efed;
+  background: rgba(148, 179, 174, 0.06);
+  border-color: transparent;
+}
+
+header.studioNav nav a.current {
+  color: #f4d08c;
+  border-color: var(--gold);
+  background: linear-gradient(transparent 40%, rgba(240, 184, 92, 0.08));
+}
+
+header.studioNav nav a.current svg {
+  opacity: 1;
+}
+
+header.studioNav .status {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(22, 32, 38, 0.9);
+  border: 1px solid rgba(148, 179, 174, 0.16);
+  font-size: 12px;
+  color: #9bb2ae;
+  max-width: 28vw;
+}
+
+header.studioNav .status:has(.live) {
+  color: #86efac;
+  border-color: rgba(52, 211, 153, 0.24);
+  background: rgba(16, 38, 34, 0.65);
+}
+
+/* Unified dashboard canvas & design tokens */
+.page-host {
+  --canvas: #0a0f12;
+  --surface-1: #11181c;
+  --surface-2: #162026;
+  --surface-3: #1d2a32;
+  --border-subtle: rgba(148, 179, 174, 0.14);
+  --border-strong: rgba(148, 179, 174, 0.26);
+  --ink: #ecf2f0;
+  --text-soft: #9bb2ae;
+  --text-dim: #738b87;
+  --mint: #34d399;
+  --mint-soft: rgba(52, 211, 153, 0.13);
+  --gold: #f0b85c;
+  --gold-soft: rgba(240, 184, 92, 0.13);
+  --sky: #60a5fa;
+  --sky-soft: rgba(96, 165, 250, 0.13);
+  --violet: #a78bfa;
+  --coral: #f87171;
+  --coral-soft: rgba(248, 113, 113, 0.13);
+  --jade: #34d399;
+  --edge: rgba(148, 179, 174, 0.16);
+  --panel: #11181c;
+  --muted: #93aba7;
+  --font-ui: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  min-height: calc(100dvh - var(--bar));
+  background:
+    radial-gradient(ellipse 75% 420px at 50% -60px, rgba(45, 212, 191, 0.065), transparent 70%),
+    linear-gradient(180deg, #0b1115 0%, #090e11 100%);
+  color: var(--ink);
+  font-family: var(--font-ui);
+}
+
+.page-host .mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.page-host .mint {
+  color: var(--mint);
+}
+
+.page-host .gold {
+  color: var(--gold);
+}
+
+.page-host .sky {
+  color: var(--sky);
+}
+
+.page-host .coral {
+  color: var(--coral);
+}
+
+.page-host .violet {
+  color: var(--violet);
+}
+
+.studio {
+  max-width: 1440px;
+  width: min(1440px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 20px 0 40px;
+}
+
+.studio .panel {
+  background: var(--surface-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
+  padding: 20px;
+}
+
+.studio .heading {
+  margin-bottom: 18px;
+}
+
+.studio h1 {
+  font-family: var(--font-ui);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin: 2px 0 0;
+}
+
+.studio .panel h3 {
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 1040px) {
+  header.studioNav {
+    gap: 16px;
+  }
+  header.studioNav nav a {
+    padding: 0 10px;
+  }
+  header.studioNav .status {
+    max-width: 24vw;
+  }
+}
+
+@media (max-width: 840px) {
+  :root {
+    --bar: 90px;
+  }
+  header.studioNav {
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 0;
+    gap: 4px 12px;
+  }
+  header.studioNav nav {
+    order: 3;
+    width: 100%;
+    height: 42px;
+    justify-content: space-around;
+  }
+  header.studioNav nav a {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+  header.studioNav .status {
+    max-width: 60vw;
+  }
+}
+
+@media (max-width: 640px) {
+  header.studioNav nav a svg {
+    display: none;
+  }
+  header.studioNav .brand small {
+    display: none;
+  }
+  .studio {
+    width: calc(100% - 24px);
+    padding-top: 14px;
+  }
+  .studio .panel {
+    padding: 14px;
+  }
+  header.studioNav .status {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+}

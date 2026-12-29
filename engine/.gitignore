@@ -1,0 +1,16 @@
+/target/
+/runs/
+/model_cache/
+/run_archives/
+/服务器登录指令.txt
+/.codex_tmp/
+/.venv/
+__pycache__/
+*.pyd
+*.so
+*.egg-info/
+node_modules/
+dist/
+*.tsbuildinfo
+
+*.dpapi

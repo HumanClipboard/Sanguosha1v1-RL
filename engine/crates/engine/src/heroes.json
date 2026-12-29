@@ -1,0 +1,55 @@
+{
+  "sunjian": {
+    "general": "SunJian", "name": "孙坚", "hp": 4, "max": 10, "faction": "wu",
+    "skills": ["Yinghun"],
+    "skins": [
+      {"name": "OL 孙坚", "portrait": "/art/ol_sunjian.jpg", "voice": "yinghun"},
+      {"name": "经典孙坚", "portrait": "/art/sunjian.jpg", "voice": "yinghun"},
+      {"name": "界孙坚", "portrait": "/art/re_sunjian.jpg", "voice": "yinghun"}
+    ]
+  },
+  "shenganning": {
+    "general": "ShenGanNing", "name": "神甘宁", "hp": 3, "max": 6, "faction": "shen",
+    "skills": ["Poxi", "Jieying"],
+    "skins": [
+      {"name": "经典形象", "portrait": "/art/gan/generalface_224.png", "voice": "gan/1"},
+      {"name": "神威如芒", "portrait": "/art/gan/22401.png", "voice": "gan/2"},
+      {"name": "锦帆劫火", "portrait": "/art/gan/22402.png", "voice": ""}
+    ]
+  },
+  "wuzhugeliang": {
+    "general": "WuZhugeLiang", "name": "武诸葛亮", "hp": 4, "max": 7, "faction": "shu",
+    "skills": ["Jincui", "Qingshi", "Zhizhe"],
+    "skins": [
+      {"name": "默认形象", "portrait": "/art/wuzhugeliang.png", "position": "36% 18%", "voice": ""}
+    ]
+  },
+  "wuluxun": {
+    "general": "WuLuXun", "name": "武陆逊", "hp": 3, "max": 3, "faction": "wu",
+    "skills": ["Xiongmu", "Zhangcai", "Ruxian"],
+    "skins": [
+      {"name": "默认形象", "portrait": "/art/wuluxun.png", "position": "24% 18%", "voice": ""}
+    ]
+  },
+  "sunquan": {
+    "general": "SunQuan", "name": "标孙权", "hp": 4, "max": 4, "faction": "wu",
+    "skills": ["Zhiheng"],
+    "skins": [
+      {"name": "经典形象", "portrait": "/art/sunquan.jpg", "voice": "sunquan"}
+    ]
+  },
+  "yingzi4": {
+    "general": "Yingzi4", "name": "4血英姿", "hp": 4, "max": 4, "faction": "",
+    "skills": ["Yingzi"],
+    "skins": [
+      {"name": "白板", "portrait": "/art/shibing1.jpg", "voice": ""}
+    ]
+  },
+  "blank4": {
+    "general": "Blank", "name": "4血白板", "hp": 4, "max": 4, "faction": "",
+    "skills": [],
+    "skins": [
+      {"name": "白板", "portrait": "/art/shibing1.jpg", "voice": ""}
+    ]
+  }
+}
