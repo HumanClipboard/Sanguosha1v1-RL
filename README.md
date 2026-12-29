@@ -1,11 +1,11 @@
 ## 这是什么
 
-三国杀 1v1 强化学习，包含 **Rust 模拟器**、**本地网页模拟器 **和 **PyTorch 强化学习训练代码**。
+三国杀 1v1 强化学习，包含 **Rust 模拟器**、**本地网页模拟器**和 **PyTorch 强化学习训练代码**。
 
 ## 项目里有什么
 
 - **Rust 模拟器**（`engine/crates/`）：1v1 规则引擎（标准 161 张 / 无木牛 160 张牌堆），目前实现的武将不多。
-- **本地网页演武台**（`engine/frontend/`、`engine/src/sgs/`）：React + FastAPI 做的牌桌界面，支持人机对战、AI 观战和本地训练监控。
+- **本地网页模拟器**（`engine/frontend/`、`engine/src/sgs/`）：React + FastAPI 做的牌桌界面，支持人机对战、AI 观战和本地训练监控。
 - **强化学习训练**（`model-src/sgs_rl/`）：PyTorch 实现的 1v1 自博弈 PPO + PFSP 训练。
 
 ## RL 架构简述
